@@ -2,7 +2,7 @@
   "id": "item-script-t20",
   "title": "Item Script para Tormenta 20",
   "description": "<p>Permite definir scripts personalizados que rodam ao usar um item no sistema Tormenta 20. Inspirado no módulo Item Macro.</p>",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "compatibility": {
     "minimum": "13",
     "verified": "14"
